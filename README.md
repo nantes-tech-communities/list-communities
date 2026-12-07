@@ -66,9 +66,8 @@ Vous pouvez rejoindre la communauté tech nantaise et échanger avec nous sur Sl
 <!-- ALL-EVENTS-LIST:START - Do not remove or modify this section -->
 |   |   |   |   |   |
 |---|---|---|---|---|
-| 2026-12-02 | Agile Nantes - Sessions mensuelles| La chocolaterie agile : financez les meilleures idées !| https://www.meetup.com/agile-nantes-sessions-mensuelles/events/316815304/ | 
-| 2026-12-02 | CocoaHeads Nantes| Cocoaheads de Noël| https://www.meetup.com/cocoaheads-nantes/events/317451115/ | 
-| 2026-12-03 | FrenchProduit Nantes| Atelier Claude Code & Claude Design| https://www.meetup.com/frenchproduit-nantes/events/317549938/ | 
+| 2026-12-08 | Generative AI Nantes| S5E04 -  Scène ouverte : sujets portés par la communauté| https://www.meetup.com/generative-ai-nantes/events/317670142/ | 
+| 2026-12-10 | Nantes Java User Group| L'IA dans mon navigateur | Adapter vos APIs à un monde d'agents | Apéro| https://www.meetup.com/nantes-java-user-group/events/317655141/ | 
 <!-- ALL-EVENTS-LIST:STOP - Do not remove or modify this section -->
 <!-- ALL-EVENTS:STOP - Do not remove or modify this section -->
 
