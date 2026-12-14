@@ -66,8 +66,7 @@ Vous pouvez rejoindre la communauté tech nantaise et échanger avec nous sur Sl
 <!-- ALL-EVENTS-LIST:START - Do not remove or modify this section -->
 |   |   |   |   |   |
 |---|---|---|---|---|
-| 2026-12-08 | Generative AI Nantes| S5E04 -  Scène ouverte : sujets portés par la communauté| https://www.meetup.com/generative-ai-nantes/events/317670142/ | 
-| 2026-12-10 | Nantes Java User Group| L'IA dans mon navigateur | Adapter vos APIs à un monde d'agents | Apéro| https://www.meetup.com/nantes-java-user-group/events/317655141/ | 
+| 2027-01-19 | Software Crafters Nantes| Meetup Software Crafters Nantes| https://mobilizon.fr/events/a3587a71-7c2c-46ee-ba22-9bfaef471c1b | 
 <!-- ALL-EVENTS-LIST:STOP - Do not remove or modify this section -->
 <!-- ALL-EVENTS:STOP - Do not remove or modify this section -->
 
