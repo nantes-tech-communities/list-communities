@@ -67,6 +67,8 @@ Vous pouvez rejoindre la communauté tech nantaise et échanger avec nous sur Sl
 |   |   |   |   |   |
 |---|---|---|---|---|
 | 2027-01-19 | Software Crafters Nantes| Meetup Software Crafters Nantes| https://mobilizon.fr/events/a3587a71-7c2c-46ee-ba22-9bfaef471c1b | 
+| 2027-01-21 | Flutter Nantes| Flutter Nantes Meetup #25 - Contribuer à Flutter & l'écosystème Google AI| https://www.meetup.com/flutter-nantes/events/317981053/ | 
+| 2027-01-21 | Lambda Nantes| LambdaNantes 15 : DDD FP, Types et Machines de Turing| https://mobilizon.fr/events/5ae27e42-9eaf-4b81-b88b-6dac39f6cb7d | 
 <!-- ALL-EVENTS-LIST:STOP - Do not remove or modify this section -->
 <!-- ALL-EVENTS:STOP - Do not remove or modify this section -->
 
